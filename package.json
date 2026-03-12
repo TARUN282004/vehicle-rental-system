@@ -14,5 +14,13 @@
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TARUN282004/vehicle-rental-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TARUN282004/vehicle-rental-system/issues"
+  },
+  "homepage": "https://github.com/TARUN282004/vehicle-rental-system#readme"
 }
